@@ -1,0 +1,8 @@
+{
+  "name": "Quadtree Engine Pro",
+  "description": "A high-performance pixel art and quadtree image processing engine with WebGL-accelerated rendering and real-time webcam/SVG capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
